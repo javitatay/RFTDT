@@ -155,6 +155,19 @@ canvas#simCanvas{display:block;width:100%;height:100px;border-radius:var(--r2);b
 .sim-leg{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--ink2)}
 .sim-leg-dot{width:8px;height:8px;border-radius:2px}
 @media(max-width:640px){.explainer-grid{grid-template-columns:1fr}.sim-sliders{grid-template-columns:1fr}.sim-results{grid-template-columns:1fr 1fr 1fr}}
+
+/* ── Texto legible en móvil ── */
+@media (max-width: 680px) {
+  .freq-num, .freq-unit, .exp-step-num, .sim-card-label, .sim-card-sub, .sim-slider-group label em { font-size: 12px; }
+}
+/* ── Objetivos táctiles ≥44 px ── */
+@media (pointer: coarse) {
+  .freq-del { min-width: 44px; justify-content: center; }
+  .sim-step-btn { width: 44px; height: 44px; }
+  input[type=range].sim-range { box-sizing: content-box; height: 4px; padding: 20px 0; background-clip: content-box; }
+  input[type=range].sim-range::-webkit-slider-thumb { width: 28px; height: 28px; }
+  input[type=range].sim-range::-moz-range-thumb { width: 28px; height: 28px; }
+}
 </style>
 </head>
 <body>
